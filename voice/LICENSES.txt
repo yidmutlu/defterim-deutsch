@@ -1,0 +1,10 @@
+Defterim Deutsch built-in German voice — made by yid.
+
+- Piper text-to-speech voices (MIT) — https://github.com/rhasspy/piper
+- Voice "de_DE-thorsten-medium": Thorsten-Voice dataset by Thorsten Müller, CC0 — https://github.com/thorstenMueller/Thorsten-Voice
+- piper-wasm phonemizer (MIT, @diffusionstudio/piper-wasm), includes espeak-ng data
+- onnxruntime-web 1.18.0 (MIT, Microsoft)
+
+- Trip characters (audio/01 to audio/12): voices designed for this app and spoken with Qwen3-TTS (Apache 2.0, Alibaba Cloud)
+  https://github.com/QwenLM/Qwen3-TTS. They are computer-made and do not copy a real person.
+- Trip single words (audio/00): "thorsten" (above). Changes: silence trimmed, volume evened, compressed to mp3.
