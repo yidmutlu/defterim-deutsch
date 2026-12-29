@@ -1,0 +1,3 @@
+words-de.txt is made from the German list of FrequencyWords by Hermit Dave (https://github.com/hermitdave/FrequencyWords), counted from OpenSubtitles 2018 (http://opus.nlpl.eu).
+Changes: only the written forms and how common they are were kept; old spellings and spellings without their umlaut were left out; packed into short lines.
+Both are under the Creative Commons licence CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
